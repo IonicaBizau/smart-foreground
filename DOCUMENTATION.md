@@ -2,7 +2,8 @@
 
 You can see below the API reference of this module.
 
-### `smartForeground(bgColor, fgColors)`
+### `smartForeground(bgColor, fgColors)` <sup><small><kbd>function</kbd></small></sup>
+
 Get a good foreground color based on a backgorund color.
 
 #### Params

@@ -57,7 +57,8 @@ console.log(smartForeground("rgb(255, 25, 255)", ["yellow", "#FF0057", "darkred"
 
 ## :memo: Documentation
 
-### `smartForeground(bgColor, fgColors)`
+### `smartForeground(bgColor, fgColors)` <sup><small><kbd>function</kbd></small></sup>
+
 Get a good foreground color based on a backgorund color.
 
 #### Params
