@@ -3,22 +3,22 @@
 const smartForeground = require("../lib");
 
 console.log(smartForeground("black"));
-// => #fffff
+// => #ffffff
 
 console.log(smartForeground("white"));
-// => #00000
+// => #000000
 
 console.log(smartForeground("yellow"));
-// => #00000
+// => #000000
 
 console.log(smartForeground("brown"));
-// => #fffff
+// => #ffffff
 
 console.log(smartForeground("#F82125"));
-// => #fffff
+// => #ffffff
 
 console.log(smartForeground("#FFC966"));
-// => #00000
+// => #000000
 
 console.log(smartForeground("darkred", ["yellow", "#FF0057", "darkred"]));
 // => yellow
